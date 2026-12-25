@@ -6,7 +6,7 @@ lang: en
 
 # Reforge privacy policy
 
-*Last updated: 29 October 2026.* · [Version française](../../privacy/)
+*Last updated: 24 December 2026.* · [Version française](../../privacy/)
 
 Reforge is an Android strength training coach. This page says what it stores, what can leave your phone, where it goes, and how you stay in control.
 
@@ -34,7 +34,7 @@ This data is in the app's private storage: other apps can't reach it.
 
 ### Home screen widgets
 
-If you add a Reforge widget to your home screen, it shows part of this data there: your weight and body fat over the last month ("Weight and body fat"), today's intake against your targets ("Today's intake"), or this week's sessions and today's ("My week"). The widget is drawn by your phone and nothing is sent to anyone, but anyone who sees your home screen also sees what it shows. No widget is added without you, and removing it from the home screen is enough to show nothing.
+If you add a Reforge widget to your home screen, it shows part of this data there: your weight and body fat over the last month ("Weight and body fat"), today's intake against your targets ("Today's intake"), the days of the last weeks it was on target ("On-target days"), or this week's sessions and today's ("My week"). The widget is drawn by your phone and nothing is sent to anyone, but anyone who sees your home screen also sees what it shows. No widget is added without you, and removing it from the home screen is enough to show nothing.
 
 ## What can leave your phone
 
