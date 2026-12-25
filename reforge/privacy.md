@@ -6,7 +6,7 @@ lang: fr
 
 # Politique de confidentialité de Reforge
 
-*Dernière mise à jour : 29 octobre 2026.* · [English version](../en/privacy/)
+*Dernière mise à jour : 24 décembre 2026.* · [English version](../en/privacy/)
 
 Reforge est une application Android de coaching de musculation. Cette page dit ce qu'elle enregistre, ce qui peut sortir de ton téléphone, vers qui, et comment tu gardes la main.
 
@@ -34,7 +34,7 @@ Ces données sont dans l'espace privé de l'application : les autres application
 
 ### Widgets de l'écran d'accueil
 
-Si tu ajoutes un widget de Reforge à ton écran d'accueil, il y affiche une partie de ces données : ton poids et ta masse grasse du dernier mois (« Poids et masse grasse »), tes apports du jour face à tes objectifs (« Apports du jour »), ou tes séances de la semaine et celle du jour (« Ma semaine »). Le widget est dessiné par ton téléphone et rien n'est envoyé à personne, mais toute personne qui voit ton écran d'accueil voit aussi ce qu'il affiche. Aucun widget n'est ajouté sans toi, et le retirer de l'écran d'accueil suffit pour ne plus rien montrer.
+Si tu ajoutes un widget de Reforge à ton écran d'accueil, il y affiche une partie de ces données : ton poids et ta masse grasse du dernier mois (« Poids et masse grasse »), tes apports du jour face à tes objectifs (« Apports du jour »), les jours des dernières semaines où ils étaient à l'objectif (« Apports corrects »), ou tes séances de la semaine et celle du jour (« Ma semaine »). Le widget est dessiné par ton téléphone et rien n'est envoyé à personne, mais toute personne qui voit ton écran d'accueil voit aussi ce qu'il affiche. Aucun widget n'est ajouté sans toi, et le retirer de l'écran d'accueil suffit pour ne plus rien montrer.
 
 ## Ce qui peut sortir de ton téléphone
 
